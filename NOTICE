@@ -1,0 +1,11 @@
+aves-merlo-sound-k238-fp16.tflite
+
+This file is a modified version of the BirdNET+ V3.0 acoustic model weights
+(BirdNET+_V3.0_Global_12K_FP16.tflite, version 3.0.1),
+Copyright (c) 2026 The BirdNET Team, licensed under the Apache License 2.0.
+Source: https://doi.org/10.5281/zenodo.24362980
+
+Changes made (2026-12-18): the per-class output layers were reduced from 11,725
+classes to 238 classes. No other weights or operations were changed.
+
+This project is not affiliated with or endorsed by the BirdNET team.
